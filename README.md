@@ -2,7 +2,7 @@
 
 ## 项目目标
 
-在 2027 年前具备 Java 后端独立开发能力，构建扎实的计算机基础与工程化思维。
+在 2027 年具备 Java 后端独立开发能力，构建扎实的计算机基础与工程化思维
 
 ## Week 1 ：工具链打通与工程化起步
 
@@ -30,9 +30,9 @@
 ### 🕳️ 踩坑与排雷记录 (Troubleshooting)
 
 - **网络与代理**：由于本地网络环境限制，直接访问 GitHub 失败。最终采用 `gh-proxy.com` 镜像代理成功克隆代码。
-- **身份认证**：GitHub 废弃了密码认证，通过生成 Personal Access Token (PAT) 配合 Git Credential Manager 解决了认证问题。
+- **身份认证**：GitHub 废弃了密码认证，通过生成 Personal Access Token (PAT) 配合 Git Credential Manager 解决了认证问题
 
 ### 下周计划
 
 - 正式进入 Java 基础语法学习（数据类型、循环、面向对象）。
-- 掌握基础算法与数据结构在 Java 中的实现。
+- 掌握基础算法与数据结构在 Java 中的实现
